@@ -1,2 +1,2 @@
-# devops-training-material
-devops-training-material
+# devops-Handy
+devops-handy
